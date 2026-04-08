@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container mt-5"></div>
+<table class="table table-bordered">
+  <div class="center-text">
+    <h2> Het Weer voor Vandaag</h2>
+    <tr>
+      <th>Plaatsnaam</th>
+      <td>{{ weer.plaatsnaam}}</td>
+    </tr>
+      
+    <tr>
+      <th>Temperatuur (°C) </th>
+      <td>{{ weer.temperature }}</td>
+    </tr>
+    <tr>
+      <th>Conditie</th>
+      <td>{{ weer.condition}}</td>
+    </tr>
+    <tr>
+      <th>Luchtvochtigheid (%)</th>
+      <td>{{ weer.humidity }} </td>
+    </tr>
+    <tr> 
+      <th>Windsnelheid (km/h) </th>
+      <td>{{ weer.wind_speed }}</td>
+    </tr>
+    <tr>
+      <th>Datum</th>
+      <td>{{ weer.timezone }}</td>
+      <td>{{ weer.local_time}} </td>
+    </tr>
+  </div>
+</table>
+</body>
+</html>
+
+
+

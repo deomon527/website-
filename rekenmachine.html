@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>rekenmachine</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f7fbff;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      text-align: center;
+      background: #9a9a9a;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    img {
+      max-width: 300px;
+      border-radius: 50px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    input {
+      margin: 10px;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      border: none;
+      background-color: #0077cc;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #005fa3;
+    }
+  </style>
+</head>
+<body>
+    
+  <div class="container">
+    <h2>Register to go for more info</h2>
+    <img src="https://tse1.mm.bing.net/th?id=OIP.rkB055rP1ieObWV_B3_iGQHaE6&pid=Api&P=0&h=180" alt="Welcome Image">
+    <form action="/rekenmachine_output" method="post">
+      <div>
+        getal 1 <input type="text" name="getal1">
+      </div>
+
+      <div>
+        bewerking <input type="text" name="bewerking">
+      </div>
+      <div>
+        getal 2 <input type="text" name="getal2">
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+    <br>
+    <!--<a href="{{ url_for('gaverder') }}">gaverder</a>-->
+  </div>
+
+</body>
+</html>
+
+

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Welcome Page</title>
+    <link 
+    rel="stylesheet"
+    href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
+    crossorigin="anonymous"
+    />
+    <style>
+      
+      body{
+        background: #fcfffd;
+        margin: 0;
+        background: linear-gradient(135deg, #89f7fe, #66a6ff);
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        overflow-x: hidden;
+      }
+      .fade-in {
+        animation: fadeIn 2s ease-in;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes move  {
+        0%   { transform: translateX(-100%); }
+        50%  { transform: translateX(0); } 
+        100% { transform: translateX(100%); }
+      }
+      h1 {
+        display: inline-block;
+        animation: move 4s infinite alternate ease-in-out;
+        color: #223797;
+        font-size: 2.5em;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+      }
+      img {
+        max-width: 900px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        margin-bottom: 20px;
+      }
+      .centered-margin-top {
+        text-align: center;
+        margin-top: 30px;
+      }
+      .text-center-div {
+        text-align: center;
+      }
+      .content {
+        max-width: 900px;
+        margin: 40px auto;
+        background: #fff;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        animation: fadeIn 1.5s ease-in;
+      }
+      footer {
+        margin-top: 50px;
+        background: rgba(0,0,0,0.7);
+        color: #ddd;
+        padding: 20px;
+      }
+      /* Floating coding symbols */
+      .floating-symbol {
+        position: fixed;
+        top: -50px;
+        font-size: 2rem;
+        color: rgba(255, 255, 255, 0.3);
+        animation: floatDown linear infinite;
+      }
+      @keyframes floatDown {
+        0% { transform: translateY(0); opacity: 1; }
+        100% { transform: translateY(110vh); opacity: 0; }
+      }
+/* section two */
+       body {
+      background: #00000000;
+      color: rgb(0, 0, 0);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+
+    /* Glowing divider */
+    .glow-divider {
+      border: none;
+      height: 4px;
+      margin: 40px 0;
+      background: linear-gradient(90deg, #00ffea, #00ff6a, #ff00f7);
+      box-shadow: 0 0 20px #00ffea, 0 0 40px #00ff6a, 0 0 60px #ff00f7;
+      animation: glow 4s linear infinite;
+    }
+
+    /* Animation to make it pulse */
+    @keyframes glow {
+      0% {
+        box-shadow: 0 0 10px #00ffea, 0 0 20px #00ff6a, 0 0 30px #ff00f7;
+      }
+      50% {
+        box-shadow: 0 0 30px #00ffea, 0 0 60px #00ff6a, 0 0 90px #ff00f7;
+      }
+      100% {
+        box-shadow: 0 0 10px #00ffea, 0 0 20px #00ff6a, 0 0 30px #ff00f7;
+      }
+    }
+
+
+    </style>
+</head>
+<body>
+<hr> </hr>
+<p> </p>
+<audio id="bgMusic" loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+<div class="text-center my-3">
+  <button id="musicBtn" class="btn btn-warning">🎵 Play Music</button>
+</div>
+
+<div class="content text-center">
+  
+  <header>
+    <h1 class="fade-in">Welkom bij Coden!</h1>
+    <h3>Leer, ontdek en programmeer samen met ons 🚀</h3>
+  </header>
+  <div class="centered-margin-top">
+    <h2>Huidige tijd:</h2>
+    <div id="clock" style="font-size:2em; font-family:'Orbitron',sans-serif; color:#00ffcc; text-shadow:0 0 10px #00ffcc;"></div>
+  </div>
+  <script>
+    function pad(n, w=2) { return n.toString().padStart(w, '0'); }
+    function updateClock() {
+      const now = new Date();
+      const date = pad(now.getDate()) + '-' + pad(now.getMonth()+1) + '-' + now.getFullYear();
+      const hours = pad(now.getHours());
+      const minutes = pad(now.getMinutes());
+      const seconds = pad(now.getSeconds());
+      const ms = pad(Math.floor(now.getMilliseconds()/10), 2);
+      document.getElementById('clock').textContent =
+        `${date} ${hours}:${minutes}:${seconds}.${ms}`;
+    }
+    setInterval(updateClock, 20);
+    updateClock();
+  </script>
+
+  <hr class="glow-divider">
+  
+  <div style="text-align: center;">
+      <h2> Het gaat over coding en programming.</h2>
+      <img src="https://tse2.mm.bing.net/th?id=OIP.GxtRPIwyCfvbBvJJtcAIKAHaE7&pid=Api&P=0&h=180" alt="Coding and programming illustration" style="max-width: 500px; border-radius: 50px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" /><br>
+  </div> 
+  The world is all about coding and programming. The world is changing not in nature but in technology and science. 
+  Robots are being built and AI is being invented. So every thing will change in the coming years
+
+  <div style="text-align: center;">
+    <h1> Coding </h1> <br>
+  </div>
+
+  <div class="container mt-5">
+    <div class="card shadow-lg p-4 bg-light rounded fade-in">
+      <h2 class="text-center text-warning mb-3">💡 Wat is Coderen?</h2>
+      <p>
+        Als je wilt leren coderen, kun je gebruikmaken van veel verschillende apps en tools, zoals 
+        <strong>Python</strong>, <strong>Java</strong>, <strong>Scratch</strong> en nog veel meer.
+      </p>
+      <p>
+        <strong>Coderen</strong> is het proces van het schrijven van code een reeks instructies die een computer moet volgen. 
+        Het woord “coderen” verwijst vaak naar het schrijven van eenvoudige scripts of programma’s in een specifieke programmeertaal.
+      </p>
+      <p>
+        Hierbij ligt de nadruk op de <em>syntaxis</em> (de regels van de taal die je gebruikt). Hoewel coderen relatief eenvoudig kan zijn, 
+        vraagt <strong>programmeren</strong> vaak om meer: complexe logica, probleemoplossend denken en inzicht in algoritmen.
+      </p>
+    </div>
+  </div>
+<hr class="glow-divider">
+
+  <div style="text-align: center;"> 
+    <h1>Python</h1>
+  </div>
+  <div class="container mt-5">
+    <div class="card shadow-lg p-4 bg-light rounded fade-in">
+      <h2 class="text-center text-warning mb-3"> 🤔💡Wat is Python?</h2>
+      <p>
+        Python is een populaire programmeer taal die in 1991 werd ontwikkeld door Guido van Rossum. Het is een veelzijdige taal die wordt gebruikt voor webontwikkeling, data-analyse, kunstmatige intelligentie en meer.
+      </p>
+      <p>Python is often referred to as the first programming language that is simple to begin with and easy to understand.</p>
+      <p>Python is een programmeertaal die veel wordt gebruikt in de industrie.</p>
+      <p>Het is een veelzijdige taal die kan worden gebruikt voor webontwikkeling, data-analyse, kunstmatige intelligentie en meer.</p>
+      <p>Python is bekend om zijn eenvoud en leesbaarheid, waardoor het een uitstekende keuze is voor beginners. Het heeft een grote gemeenschap en veel beschikbare bibliotheken, wat het gemakkelijk maakt om snel aan de slag te gaan.
+      </p>
+    </div>
+  </div>
+
+  <div style="text-align:center;" >
+    <h2 class= "text-success mt-4"> 🔧Belangrijkste kenmerken van Python </h2>
+  </div>
+  <ul>
+    <li><strong>Eenvoudige syntaxis</strong> - lijk op gewone Engelse zinnen </li>
+    <li><strong>Platformonafhankelijk</strong> - Werk op Windows, Mac en Linux </li>
+    <li><strong>Veelzijdig</strong> - Van webontwikkeling tot data-analyse </li>
+    <li><strong>Grote community</strong> - Veel documentatie en hulp beschikbaar</li>
+  </ul>
+  <div style="text-align:center;" >
+    <h2 class= "text-success mt-4"> 📌 Wat kun je doen met Python?</h2>
+  </div>
+  <ul>
+    <li>Webontwikkeling (Flask, Django)</li>
+    <li>Kunstmatige intelligentie (Tensorflow, Scikit-learn)</li>
+    <li>Automatisering van taken (bijv. Scripts schrijven)</li>
+    <li>Games bouwen (Pygame)</li>
+  </ul>  
+  <div style="text-align:center;" >
+  <h3 class="text-success mt-4"> 💻 Voorbeeld van een eenvoudig Python-programma:</h3>
+  </div>
+  <pre><code>
+  <em>
+    <strong>#Een simpel Python programma</strong>
+    naam = input("Wat is je naam")
+    print(f"hallo, {naam}!")
+  </em>
+  </code></pre>
+  <!--<hr class="glow-divider"> --->
+  <div style="text-align:center;"><h2> 🧭 Hoe begin je?</h2></div>
+  <ol>
+    <li>Download Python via <a href="https://www.python.org" target="_blank">Python.org</a></li>
+    <li>Installeer een eenvoudige editor zoals <strong>Thonny</strong> of <strong>Visual Studio Code</strong></li>
+    <li>Schrijf je eerste programma! en run het</li>
+  </ol>
+  <h3 class="text-success mt-4"> 📚 Aanbevolen bronnen:</h3>
+  <ul>
+    <li><a href="https://www.W3Schools.com/python/" target="_blank" rel="noopener">W3schools Python</a></li>
+    <li><a href="https://docs.python.org/3/" target="_blank" rel="noopener">Officiële python documentatie</a></li>
+    <li><a href="https://realpython.com" target="_blank" rel="noopener">Real python tutorials</a></li>
+    <li><a href="https://www.youtube.com/results?search_query=W3Schools.com" target="_blank" rel="noopener" class="text-info">W3Schools.com</a></li>
+  </ul>
+  <p> </p>
+  <hr class="glow-divider">
+   <div style="text-align: center;">
+      <a href="http://localhost:5000/gaverder">Gaverder</a> <br>
+      <a href="http://localhost:5000/home">home</a> <br> 
+      <a href="http://localhost:5000/info">info</a> <br>
+      <a href="http://w3schools.com/">Python</a> 
+   </div>
+  </hr>
+  <p> </p>
+  <div style="text-align: center;">
+    <footer class="bg-dark text-black text-center p-4 mt-5">
+      <p>
+        Watch the python tutorials on our YouTube channel <a href="https://www.youtube.com/results?search_query=W3Schools.com" target="_blank" rel="noopener" class="text-info">W3Schools.com</a> on YouTube 🎧
+      </p>
+   </footer>
+  </div>
+  <a href="https://www.youtube.com/watch?v=5YDVJaItmaY&pp=ygUPd2ViIGRldmVsb3BtZW50">youtube</a> 
+</div>
+
+<script>
+  const music = document.getElementById("bgMusic");
+  const btn = document.getElementById("musicBtn");
+
+  let isPlaying = false;
+
+  btn.addEventListener("click", () => {
+    if(isPlaying){
+      music.pause();
+      btn.textContent = "🎵 Play Music";
+      isPlaying = false;
+    } else {
+      music.play();
+      btn.textContent = "⏸️ Pause Music";
+      isPlaying = true;
+    }
+  });
+
+  const symbols = ["{ }", "</>", "⚙️", "💻", "🖥️", "🔧", "📊"];
+  function createSymbol() {
+    const el = document.createElement("div");
+    el.className = "floating-symbol";
+    el.style.left = Math.random() * 100 + "vw";
+    el.style.animationDuration = (3 + Math.random() * 5) + "s";
+    el.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+    document.body.appendChild(el);
+    setTimeout(() => el.remove(), 8000);
+  }
+  setInterval(createSymbol, 1000);
+</script>
+
+<script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" crossorigin="anonymous"></script>
+</body>
+</html>
+

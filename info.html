@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Info Pagina - Java & Scratch</title>
+  <style>
+    :root {
+      --bg-color: #f9f9f9;
+      --text-color: #333;
+      --card-bg: #fff;
+    }
+
+    body.dark {
+      --bg-color: #121212;
+      --text-color: #e0e0e0;
+      --card-bg: #1e1e1e;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      animation: fadeIn 2s ease-in;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes move {
+      0%   { transform: translateX(-100%); }
+      50%  { transform: translateX(0); }
+      100% { transform: translateX(100%); }
+    }
+
+    h1 {
+      animation: move 5s infinite alternate ease-in-out;
+      display: inline-block;
+      color: #2c3e50;
+    }
+
+    h2 {
+      color: #007BFF;
+    }
+
+    .center {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    img {
+      max-width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    a {
+      color: #007BFF;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .section {
+      margin: 40px auto;
+      max-width: 600px;
+      padding: 20px;
+      background: var(--card-bg);
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .toggle-button {
+      margin: 10px;
+      padding: 6px 12px;
+      background: #007BFF;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="center">
+    <h1>Info Pagina</h1> <br>
+    <button class="toggle-button" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+  </div>
+
+  <div class="section">
+    <h2>Over dit project</h2>
+    <p>
+      Welkom! Op deze pagina deel ik wat ik leer over programmeren, vooral met Java en Scratch.  
+      Ik ben net begonnen en ik vind het geweldig om te ontdekken hoe code werkt.  
+      Scratch helpt me om creatief te denken, terwijl Java me leert hoe professionele software wordt gebouwd.
+    </p>
+  </div>
+  
+
+  <div class="section">
+
+    <div class="section">
+      <h2>Wat is Scratch?</h2>
+      <p>
+        <strong>Scratch</strong> is een visuele programmeertaal speciaal gemaakt voor beginners, vooral kinderen en jongeren. In plaats van code te typen, gebruik je gekleurde blokken die je aan elkaar klikt om een programma te bouwen. Het is ontwikkeld door het <a href="https://scratch.mit.edu" target="_blank">MIT Media Lab</a>.
+      </p>
+    
+      <h3>✨ Belangrijke kenmerken:</h3>
+      <ul>
+        <li>Visueel en gemakkelijk te begrijpen</li>
+        <li>Geen installatie nodig – werkt in je browser</li>
+        <li>Perfect voor het maken van <strong>games, animaties</strong> en <strong>verhalen</strong></li>
+        <li>Je kunt jouw projecten delen met anderen via de Scratch-website</li>
+      </ul>
+    
+      <h3>📘 Voorbeeldproject</h3>
+      <p>Met Scratch kun je bijvoorbeeld een spel maken waarin een kat beweegt als je op de pijltjestoetsen drukt. Je gebruikt dan blokken zoals:</p>
+      <ul>
+        <li>“Wanneer groene vlag wordt aangeklikt”</li>
+        <li>“Als toets (pijl rechts) wordt ingedrukt” → “verander x met 10”</li>
+        <li>“Speel geluid miauw af”</li>
+      </ul>
+    
+      <h3>🌐 Scratch Online Editor</h3>
+      <p>
+        Je kunt meteen beginnen met programmeren op:
+        <a href="https://scratch.mit.edu/projects/editor/" target="_blank">scratch.mit.edu/projects/editor</a>
+      </p>
+    
+      <h3>📚 Leerbronnen:</h3>
+      <ul>
+        <li><a href="https://scratch.mit.edu/ideas">Scratch ideeënpagina (voor inspiratie)</a></li>
+        <li><a href="https://www.scratchgarden.com/">Scratch Garden (leuke lessen en video's)</a></li>
+        <li><a href="https://csfirst.withgoogle.com/s/en/home">Google CS First met Scratch</a></li>
+        <li><a href="https://geeksforgeeks.org/scratch-tutorial"> geeksforgeeks scratch turtoriols</a></li>
+        
+      </ul>
+    </div>
+    
+    <!--<h2>Wat is Scratch?</h2>
+    <p>
+      Scratch is een visuele programmeertaal voor beginners.  
+      Je gebruikt blokken om verhalen, games en animaties te maken.  
+      Het is leuk, leerzaam, en perfect om de basis van programmeren te begrijpen.
+    </p>
+    <div style="text-align:center;">
+     <a href="http://geeksforgeeks.org/scratch-tutorial"> Scratch </a> 
+   </div>
+  </div>-->
+
+  
+  <div class="section">
+
+    <div class="section">
+      <h2>Wat is Java?</h2>
+      <p>
+        Java is een populaire programmeertaal die is ontwikkeld in 1995. Het is een objectgeoriënteerde taal die vaak gebruikt wordt voor het bouwen van apps, games, websites en zelfs banksoftware. Java is bekend om zijn slogan: <strong>“Write Once, Run Anywhere”</strong>, wat betekent dat je je code maar één keer hoeft te schrijven, en die kan draaien op elk apparaat dat Java ondersteunt.
+      </p>
+    
+      <h3>🔑 Belangrijke eigenschappen van Java:</h3>
+      <ul>
+        <li><strong>Objectgeoriënteerd:</strong> Je werkt met objecten en klassen om je programma overzichtelijk te houden.</li>
+        <li><strong>Platformonafhankelijk:</strong> Java-code draait op elke computer met de Java Virtual Machine (JVM).</li>
+        <li><strong>Veilig en stabiel:</strong> Java is ontworpen om fouten te beperken en veilig te blijven draaien.</li>
+        <li><strong>Grote gemeenschap:</strong> Er zijn veel voorbeelden, hulpbronnen en forums om te leren.</li>
+      </ul>
+    
+      <h3>📦 Waarvoor kun je Java gebruiken?</h3>
+      <ul>
+        <li>Android apps</li>
+        <li>Webapplicaties en servers</li>
+        <li>Desktop software</li>
+        <li>Bedrijfssoftware (bijv. banken en ziekenhuizen)</li>
+        <li>Games en simulaties</li>
+      </ul>
+    
+      <h3>🚀 Hoe begin je met Java?</h3>
+      <ol>
+        <li>Installeer het <strong>Java Development Kit (JDK)</strong> van Oracle of OpenJDK.</li>
+        <li>Kies een editor, zoals IntelliJ IDEA, Eclipse of VS Code.</li>
+        <li>Leer de basis: variabelen, loops, methoden en klassen.</li>
+        <li>Oefen met kleine projecten zoals rekenmachines of spelletjes.</li>
+      </ol>
+    
+      <h3>📘 Voorbeeldcode</h3>
+      <pre>
+    <code>
+    import java.util.Scanner;
+    
+    public class HalloProgramma {
+        public static void main(String[] args) {
+            Scanner scanner = new Scanner(System.in);
+            System.out.print("Wat is jouw naam? ");
+            String naam = scanner.nextLine();
+            System.out.println("Hallo, " + naam + "! Welkom bij Java.");
+            scanner.close();
+        }
+    }
+    </code>
+      </pre>
+    
+      <h3>📚 Aanbevolen bronnen:</h3>
+      <ul>
+        <li><a href="https://www.w3schools.com/java/">Java Tutorial - W3Schools</a></li>
+        <li><a href="https://www.codecademy.com/learn/learn-java">Codecademy - Learn Java</a></li>
+        <li><a href="https://docs.oracle.com/javase/tutorial/">Officiële Java Tutorials</a></li>
+        <li><a href="https://replit.com/languages/java10">Online Java Editor - Replit</a></li>
+      </ul>
+    </div>
+   <!---- <h2>Wat is Java?</h2>
+    <p>
+      Java is een populaire programmeertaal die vaak wordt gebruikt voor apps, games en websites.  
+      Het is iets moeilijker dan Scratch, maar het is krachtig en wordt gebruikt in de echte wereld.  
+      Ik gebruik Java om te leren hoe professionele programma's werken.
+    </p>
+    <div style="text-align:center;">
+    <a href="http://w3schools.com/java/"> Java </a> 
+    </div>
+  </div>-->
+
+  <div class="section">
+    <h2>Vaardigheden (Skills)</h2>
+    <ul>
+      <li>Scratch - creatieve projecten bouwen</li>
+      <li>Java - basis programmeren met variabelen, loops en functies</li>
+      <li>Problemen oplossen door logisch denken</li>
+      <li>Doorzetten en blijven leren!</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Leerdoelen (Learning Goals)</h2>
+    <ul>
+      <li>Een spel maken in Scratch</li>
+      <li>Mijn eerste Java-project bouwen</li>
+      <li>Begrijpen wat objectgeoriënteerd programmeren is</li>
+      <li>Een kleine app bouwen die echt werkt</li>
+    </ul>
+  </div>
+
+ <!---- <div class="section">
+    <h2>Contact Info</h2>
+    <p>
+      📧 E-mail: jouwnaam@example.com <br>
+      💬 Instagram: @jouwaccount <br>
+      🌐 Website: <a href="http://localhost:5000/home">Homepagina</a>
+    </p>
+  </div>-->
+
+  <p class="center">Scratch jouw ideeën tot leven & bouw in Java voor de toekomst 🚀</p>
+
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark');
+    }
+  </script>
+<div style="text-align: center;">
+<a href="http://localhost:5000/home"> home </a> 
+</div>
+</body>
+</html>

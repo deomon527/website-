@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Geschiedenis</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"/>
+</head>
+<body>
+<div class="container mt-5">
+    <h2>statistiek</h2>
+    <table class=" table table-bordered">
+        <tr>
+            <th>Totaal aantal regels</th>
+            <td>{{ regel_count }}</td>
+
+        </tr>
+        <tr> 
+            <th> Gootste getal</th>
+            <td>{{ max_getal }}</td>
+        </tr>
+          <tr> 
+            <th> Gootste result</th>
+            <td>{{ max_result }}</td>
+        </tr>
+      
+    </table>
+
+    <h2>Rekenmachine Geschiedenis</h2>
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Getal 1</th>
+                <th>Bewerking</th>
+                <th>Getal2</th>
+                <th>Resultaat</th>
+                <th>Datum</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in records %}
+            <tr>
+                <td>{{ row.getal1 }}</td>
+                <td>{{ row.bewerking }}</td>
+                <td>{{ row.getal2 }}</td>
+                <td>{{ row.resultaat }}</td>
+                <td>{{ row.datum }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+

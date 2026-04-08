@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smooth Seconds Neon Clock</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+        html, body {
+            height: 100%;
+            margin: 0;
+            font-family: 'Orbitron', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 2s ease;
+        }
+
+        #clock {
+            font-size: 4em;
+            text-align: center;
+            transition: color 2s ease, text-shadow 2s ease;
+        }
+
+        /* Neon Green */
+        .neon-green {
+            color: #00ffcc;
+            text-shadow: 0 0 5px #00ffcc,
+                         0 0 10px #00ffcc,
+                         0 0 20px #00ffcc,
+                         0 0 40px #00ffcc;
+        }
+
+        /* Alarm Red */
+        .alarm-red {
+            color: #ff0000;
+            text-shadow: 0 0 5px #ff0000,
+                         0 0 10px #ff0000,
+                         0 0 20px #ff0000,
+                         0 0 40px #ff0000;
+        }
+
+        /* Futuristic Blue */
+        .future-blue {
+            color: #00aaff;
+            text-shadow: 0 0 5px #00aaff,
+                         0 0 10px #00aaff,
+                         0 0 20px #00aaff,
+                         0 0 40px #00aaff;
+        }
+    </style>
+</head>
+<body>
+    <div id="clock" class="neon-green"></div>
+
+    <script>
+        const colors = [
+            {className: 'neon-green', bgColor: '#001f1f'},
+            {className: 'alarm-red', bgColor: '#2f0000'},
+            {className: 'future-blue', bgColor: '#001f2f'}
+        ];
+        let colorIndex = 0;
+
+        function updateClock() {
+            const now = new Date();
+            const date = now.toLocaleDateString();
+            const time = now.toLocaleTimeString('en-US', { hour12: false });
+            document.getElementById('clock').textContent = `${date} ${time}`;
+        }
+
+        function cycleColors() {
+            colorIndex = (colorIndex + 1) % colors.length;
+            const color = colors[colorIndex];
+            const clock = document.getElementById('clock');
+            clock.className = color.className;
+            document.body.style.backgroundColor = color.bgColor;
+        }
+
+        // Update clock continuously for smooth seconds
+        setInterval(updateClock, 50); // 20 frames per second
+        updateClock();
+
+        // Change colors every 5 seconds
+        setInterval(cycleColors, 5000);
+    </script>
+</body>
+</html>

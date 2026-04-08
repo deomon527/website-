@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> output Page </title>
+    <link 
+    rel="stylesheet"
+    href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstraps.min.css"
+    crossorigin="anonymous"
+    />
+    <style>
+      body{
+        background: #fcfffd;
+      
+      }
+      .fade-in {
+        animation: fadeIn 2s ease-in;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+
+      }
+      </style>
+    <style>
+    @keyframes move  {
+      0%   { transform: translateX(-100%); }
+      50%  { transform: translateX(0); } 
+      100% { transform: translateX(100%); }
+    }
+
+    h1 {
+      display: inline-block;
+      animation: move 4s infinite alternate ease-in-out;
+    }
+    img {
+      max-width: 900px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+    }
+    
+  
+    </style>
+</head>
+<body>
+    
+  <h2> 
+    {{ getal1 }}   {{ bewerking}} {{ getal2 }} = {{ resultaat }}	
+  </h2>
+
+</body>
+</html>
+
